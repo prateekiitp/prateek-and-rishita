@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Prateek and Rishita//Wedding Invitation//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Prateek and Rishita
+BEGIN:VEVENT
+UID:wedding-prateek-rishita@wedding
+DTSTAMP:20261202T211956Z
+DTSTART:20270127T143000Z
+DTEND:20270127T183000Z
+SUMMARY:Wedding Ceremony — Prateek & Rishita
+LOCATION:Lavanya Grand\, C-144\, Mayapuri Rd\, Mayapuri Industrial Area P
+ hase II\, Mayapuri\, New Delhi\, Delhi
+DESCRIPTION:Join us for the sacred wedding ceremony as we exchange vows a
+ nd begin our journey together.
+END:VEVENT
+BEGIN:VEVENT
+UID:reception-prateek-rishita@wedding
+DTSTAMP:20261202T211956Z
+DTSTART:20270129T143000Z
+DTEND:20270129T173000Z
+SUMMARY:Wedding Reception — Prateek & Rishita
+LOCATION:Swarn Farms (Lawn-3)\, Pilibhit Bypass Road\, Bareilly\, Uttar P
+ radesh 243006
+DESCRIPTION:Celebrate with us at the reception as we welcome the new chap
+ ter of our lives surrounded by family and friends.
+END:VEVENT
+END:VCALENDAR
